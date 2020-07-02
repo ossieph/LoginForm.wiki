@@ -42,14 +42,18 @@ Membuat Form Login
 8. Kemudian menjalankan form loginnya dengan mengetikkan link localhost/ossie/index.php/login kemudian mengisi username : wawa dan password : wawa 
    seperti gambar dibawah ini:
 
+   ![10](https://user-images.githubusercontent.com/62318886/86310385-27d29200-bc48-11ea-96a5-48045f66873d.PNG)
 
    Jika username dan password tersedia pada database yang dibuat diatas makan akan muncul halaman yang berisi "Login Berhasil" seperti gambar 
    dibawah ini:
 
-
+   ![11](https://user-images.githubusercontent.com/62318886/86310387-2903bf00-bc48-11ea-8894-26dbd6e186fc.PNG)
 
 9. Saat memasukan username dan password yang mana datanya tidak terdapat di database yang dibuat diatas maka akan muncul eror:
 
+   ![12](https://user-images.githubusercontent.com/62318886/86310390-2b661900-bc48-11ea-8e68-bd63c96b16eb.PNG)
 
+   ![13](https://user-images.githubusercontent.com/62318886/86310392-2c974600-bc48-11ea-9569-26973ff0cde0.PNG)
 
+ 
 
