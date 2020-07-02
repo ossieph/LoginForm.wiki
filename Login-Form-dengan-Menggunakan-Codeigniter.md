@@ -7,7 +7,7 @@ Membuat Form Login
 2. Kemuadian melakukan konfigurasi koneksi database pada framework CodeIgniter, dengan membuka file database.php yang ada pada direktori app/config 
    /database.php.
 
-   ![1](https://user-images.githubusercontent.com/62318886/86310069-5e5bdd00-bc47-11ea-961e-501c9323f5a3.PNG) 
+   ![1](https://user-images.githubusercontent.com/62318886/86310207-a844c300-bc47-11ea-9c3f-a5c1319a0530.PNG)
 
    Pada bagian hostname => 'localhost', username=>'root', password=>'', dan database=>'tekweb'
 
