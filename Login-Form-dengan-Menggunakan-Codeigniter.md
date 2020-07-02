@@ -24,21 +24,22 @@ Membuat Form Login
 
 4. Membuat file v_login.php yang berada di direktori app/view dengan code seperti dibawah ini :
 
-
+   ![6](https://user-images.githubusercontent.com/62318886/86310293-e3df8d00-bc47-11ea-9f6d-03f97cbddd0e.PNG)
 
 5. Kemudian membuat file m_login.php pada direktori app/models
 
+   ![7](https://user-images.githubusercontent.com/62318886/86310295-e5a95080-bc47-11ea-9615-6efe3f0a5d38.PNG)
 
 6. Membuat halaman home, dengan cara membuat file admin.php terlebih dahulu pada direktori app/controller, codenya seperti gambar dibawah ini:
 
-
+  ![8](https://user-images.githubusercontent.com/62318886/86310299-e6da7d80-bc47-11ea-8180-298aa2b8982a.PNG)
 
 7. Selanjutnya membuat file v_admin.php di dalam direktori app/view karena pada function admin.php indexnya me-load file view dengan nama 
    v_admin.php.
 
+   ![9](https://user-images.githubusercontent.com/62318886/86310301-e80baa80-bc47-11ea-98ba-509e2371ea35.PNG)
 
-
-8. Kemudian menjalankan form loginnta dengan mengetikkan link localhost/ossie/index.php/login kemudian mengisi username : wawa dan password : wawa 
+8. Kemudian menjalankan form loginnya dengan mengetikkan link localhost/ossie/index.php/login kemudian mengisi username : wawa dan password : wawa 
    seperti gambar dibawah ini:
 
 
